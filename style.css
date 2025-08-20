@@ -1,0 +1,44 @@
+body{
+    background-color: blue;
+}
+
+select{
+    text-align: center;
+    font-size: 250%;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    cursor: pointer;
+}
+
+button{
+    font-size: 350%;
+    position: absolute;
+    left: 50%;
+    top: 73%;
+    transform: translate(-50%, -50%);
+
+    cursor: pointer;
+}
+
+h1{
+    color: white;
+    font-size: 250%;
+    position: absolute;
+    left: 50%;
+    top: 20%;
+    transform: translate(-50%, -50%);
+}
+
+h2{
+    font-size: 200%;
+    color: gray;
+
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%, -50%);
+}

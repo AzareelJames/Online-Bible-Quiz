@@ -1,0 +1,39 @@
+{
+    "correct":
+    [
+    "Correct Answer", "Amen", "Faithful", "God Bless",
+    "Jesus Loves you", "Correct"
+    ],
+
+    "questions":
+    [
+    "Who said John 3:16?", 
+    "Is Jesus a Messiah?",
+    "How many days God create the World?",
+    "Trust in the Lord with all thine _____;",
+    "Who knock at the door in Revelation 3:20?",
+    "How many books of the Bible?",
+    "God call us _________.",
+    "For ye are all the children of God by _____ in Christ Jesus.",
+    "Which Book does not belong to the Old Testament?"
+    ],
+
+    "answers":
+    [
+    "Jesus", "Yes", "6", "heart", "Jesus", 
+    "66", "Believers", "faith", "Jude"
+    ],
+
+    "choices":
+    [
+        ["John", "Peter", "Jesus", "Joseph"],
+        ["Yes", "No"],
+        ["2", "4", "8", "6"],
+        ["death", "heart", "spirit", "messiah"],
+        ["Peter", "Jesus", "Roman Pilate", "Satan"],
+        ["66", "100", "72", "33"],
+        ["Believers", "Understanders", "Sinners", "Angels"],
+        ["Father", "Satan", "spirit", "faith"],
+        ["Genesis", "Psalms", "Jude", "Malachi"]
+    ]
+}
